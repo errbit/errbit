@@ -46,6 +46,8 @@ jobs:
         id: actionlint
         with:
           pyflakes: false
+          tool-repo-owner: "kjanat"
+          tool-repo-name: "actionlint"
 
       - name: actionlint Summary
         if: ${{ steps.actionlint.outputs.exit-code != 0 }}
