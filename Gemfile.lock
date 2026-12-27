@@ -93,8 +93,8 @@ GEM
       version_gem (~> 1.1, >= 1.1.19)
     ast (2.4.3)
     attr_extras (7.1.0)
-    auth-sanitizer (0.2.5)
-      version_gem (~> 1.1, >= 1.1.16)
+    auth-sanitizer (0.2.7)
+      version_gem (~> 1.1, >= 1.1.18)
     base64 (0.3.0)
     bcrypt (3.1.22)
     bigdecimal (4.1.3)
@@ -779,7 +779,7 @@ CHECKSUMS
   anonymous_loader (0.1.7) sha256=e0d37f7080c5fea1c019c17e139d1e226b1df832cf32a3d435816a07437fa95b
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   attr_extras (7.1.0) sha256=d96fc9a9dd5d85ba2d37762440a816f840093959ae26bb90da994c2d9f1fc827
-  auth-sanitizer (0.2.5) sha256=eec0f5ee354931a1431be6f7025bc38d03db1731a2185726cbe6248e49bee177
+  auth-sanitizer (0.2.7) sha256=10debfbd669595cf980a2fe21455db31d1bdd42ea4c77478f7a5d4755cb3b5c9
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bcrypt (3.1.22) sha256=1f0072e88c2d705d94aff7f2c5cb02eb3f1ec4b8368671e19112527489f29032
   bigdecimal (4.1.3) sha256=61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66
